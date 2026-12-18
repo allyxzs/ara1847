@@ -1,0 +1,37 @@
+{
+  "rides": [
+    {
+      "name": "Pico Alto Cable Car",
+      "kind": "cable",
+      "riseM": 820,
+      "lengthM": 2100,
+      "rideMin": 12,
+      "queueMin": 25,
+      "price": 24,
+      "capacityPerHour": 900,
+      "viewpoint": 10
+    },
+    {
+      "name": "Old Town Funicular",
+      "kind": "funicular",
+      "riseM": 140,
+      "lengthM": 320,
+      "rideMin": 4,
+      "queueMin": 10,
+      "price": 6,
+      "capacityPerHour": 600,
+      "viewpoint": 8
+    },
+    {
+      "name": "Serra Gondola",
+      "kind": "gondola",
+      "riseM": 540,
+      "lengthM": 2600,
+      "rideMin": 16,
+      "queueMin": 5,
+      "price": 18,
+      "capacityPerHour": 1800,
+      "viewpoint": 9
+    }
+  ]
+}
